@@ -1,0 +1,6 @@
+/target/
+/reports/
+/performance/results/
+*.jtl
+*.log
+src/test/resources/configs/secrets.properties

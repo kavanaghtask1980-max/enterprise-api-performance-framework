@@ -1,0 +1,12 @@
+services:
+  booking-api:
+    image: mwinteringham/restful-booker:latest
+    container_name: restful-booker-sut
+    ports:
+      - "3001:3001"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:3001/ping > /dev/null || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 5s

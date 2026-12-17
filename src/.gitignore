@@ -1,0 +1,7 @@
+target/
+reports/
+performance/results/
+*.jtl
+*.log
+.DS_Store
+src/test/resources/configs/secrets.properties

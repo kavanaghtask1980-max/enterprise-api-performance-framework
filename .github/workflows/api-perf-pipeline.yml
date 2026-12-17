@@ -1,0 +1,133 @@
+name: Java API & JMeter Performance CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: 'REST Assured Test Suite Profile'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - smoke
+          - crud
+          - contract
+          - security
+      threads:
+        description: 'JMeter Virtual Users (Threads)'
+        required: true
+        default: '10'
+        type: choice
+        options:
+          - '5'
+          - '10'
+          - '25'
+      loops:
+        description: 'JMeter Iterations per Virtual User'
+        required: true
+        default: '3'
+        type: choice
+        options:
+          - '2'
+          - '3'
+          - '5'
+
+jobs:
+  rest-assured-api-suite:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v5
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v5
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: Boot Ephemeral Microservice SUT (Docker)
+        run: docker compose up -d --wait booking-api
+
+      - name: Execute REST Assured API & Schema Contract Suite
+        run: |
+          SELECTED_SUITE="${{ inputs.suite || 'all' }}"
+          if [ "$SELECTED_SUITE" = "all" ]; then
+            mvn clean test -Denv=qa -DbaseUrl=http://localhost:3001
+          else
+            mvn clean test -P"$SELECTED_SUITE" -Denv=qa -DbaseUrl=http://localhost:3001
+          fi
+
+      - name: Upload ExtentReports & Surefire Results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rest-assured-api-reports
+          path: |
+            reports/
+            target/surefire-reports/
+          if-no-files-found: ignore
+
+      - name: Tear Down Microservice SUT
+        if: always()
+        run: docker compose down
+
+  jmeter-performance-gate:
+    needs: rest-assured-api-suite
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v5
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v5
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Boot Ephemeral Microservice SUT (Docker)
+        run: docker compose up -d --wait booking-api
+
+      - name: Install Apache JMeter 5.6.3
+        run: |
+          curl -fsSL https://apache.org/dist/jmeter/binaries/apache-jmeter-5.6.3.tgz -o /tmp/jmeter.tgz
+          tar -xzf /tmp/jmeter.tgz -C /tmp
+          echo "/tmp/apache-jmeter-5.6.3/bin" >> $GITHUB_PATH
+
+      - name: Run Non-GUI JMeter Load Test & Generate HTML Dashboard
+        run: |
+          mkdir -p performance/results
+          THREADS="${{ inputs.threads || '10' }}"
+          LOOPS="${{ inputs.loops || '3' }}"
+          cd performance
+          jmeter -n -t booking_load_test.jmx \
+            -Jhost=localhost -Jport=3001 -Jthreads="$THREADS" -Jrampup=5 -Jloops="$LOOPS" \
+            -l results/load_results.jtl \
+            -e -o results/html-dashboard
+
+      - name: Enforce Zero-Error & SLA Latency Quality Gate
+        run: |
+          FAILURES=$(awk -F',' 'NR>1 && $8=="false" {count++} END {print count+0}' performance/results/load_results.jtl)
+          TOTAL=$(awk 'NR>1 {count++} END {print count+0}' performance/results/load_results.jtl)
+          echo "Total Samplers Executed: $TOTAL | Failed Samplers (HTTP or >1000ms SLA): $FAILURES"
+          if [ "$FAILURES" -gt 0 ]; then
+            echo "PERFORMANCE GATE FAILED: $FAILURES requests breached SLA or returned errors."
+            exit 1
+          fi
+
+      - name: Upload JMeter HTML Dashboard & JTL Metrics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jmeter-performance-dashboard
+          path: performance/results/
+          if-no-files-found: ignore
+
+      - name: Tear Down Microservice SUT
+        if: always()
+        run: docker compose down

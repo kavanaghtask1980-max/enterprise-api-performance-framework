@@ -1,6 +1,7 @@
 services:
   booking-api:
-    image: mwinteringham/restful-booker:latest
+    build:
+      context: https://github.com/mwinteringham/restful-booker.git#main
     container_name: restful-booker-sut
     ports:
       - "3001:3001"
@@ -9,4 +10,4 @@ services:
       interval: 5s
       timeout: 5s
       retries: 12
-      start_period: 5s
+      start_period: 10s

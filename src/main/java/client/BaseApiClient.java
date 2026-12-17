@@ -12,7 +12,7 @@ public abstract class BaseApiClient {
         return new RequestSpecBuilder()
                 .setBaseUri(ConfigManager.get("baseUrl"))
                 .setContentType(ContentType.JSON)
-                .setAccept(ContentType.JSON)
+                .setAccept("*/*")
                 .log(LogDetail.URI)
                 .log(LogDetail.METHOD)
                 .build();

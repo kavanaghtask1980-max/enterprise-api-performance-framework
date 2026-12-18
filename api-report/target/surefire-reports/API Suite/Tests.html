@@ -57,9 +57,9 @@ function toggleAllBoxes() {
 <tr>
 <td>Tests passed/Failed/Skipped:</td><td>12/0/0</td>
 </tr><tr>
-<td>Started on:</td><td>Fri Dec 18 12:23:30 UTC 2026</td>
+<td>Started on:</td><td>Fri Dec 18 17:02:51 UTC 2026</td>
 </tr>
-<tr><td>Total time:</td><td>2 seconds (2280 ms)</td>
+<tr><td>Total time:</td><td>2 seconds (2498 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,27 +76,12 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='tests.security.ApiSecurityBoundaryTests.verifyForgedTokenMutationIsRejected()'><b>verifyForgedTokenMutationIsRejected</b><br>Test class: tests.security.ApiSecurityBoundaryTests<br>Test method: Verify forged/expired session token on PUT and PATCH returns HTTP 403 Forbidden</td>
-<td></td>
-<td>0</td>
-<td>tests.security.ApiSecurityBoundaryTests@63355449</td></tr>
-<tr>
-<td title='tests.crud.BookingCrudLifecycleTests.verifyBookingSearchFilterByName()'><b>verifyBookingSearchFilterByName</b><br>Test class: tests.crud.BookingCrudLifecycleTests<br>Test method: Verify query parameter filtering by firstname and lastname</td>
-<td></td>
-<td>0</td>
-<td>tests.crud.BookingCrudLifecycleTests@6580cfdd</td></tr>
-<tr>
-<td title='tests.negative.BookingNegativeValidationTests.verifyMalformedJsonPayloadReturns400()'><b>verifyMalformedJsonPayloadReturns400</b><br>Test class: tests.negative.BookingNegativeValidationTests<br>Test method: Verify malformed JSON payload on POST /booking returns HTTP 400 Bad Request</td>
-<td></td>
-<td>0</td>
-<td>tests.negative.BookingNegativeValidationTests@9353778</td></tr>
-<tr>
-<td title='tests.smoke.ApiHealthSmokeTests.verifyInvalidCredentialsRejected()'><b>verifyInvalidCredentialsRejected</b><br>Test class: tests.smoke.ApiHealthSmokeTests<br>Test method: Verify invalid credentials are rejected without issuing a token</td>
+<td title='tests.smoke.ApiHealthSmokeTests.verifyValidAuthTokenGeneration()'><b>verifyValidAuthTokenGeneration</b><br>Test class: tests.smoke.ApiHealthSmokeTests<br>Test method: Verify valid admin credentials issue an active session token</td>
 <td></td>
 <td>0</td>
 <td>tests.smoke.ApiHealthSmokeTests@a9cd3b1</td></tr>
 <tr>
-<td title='tests.crud.BookingCrudLifecycleTests.verifyCompleteBookingCrudLifecycle()'><b>verifyCompleteBookingCrudLifecycle</b><br>Test class: tests.crud.BookingCrudLifecycleTests<br>Test method: Verify full Create -> Read -> Update -> Patch -> Delete booking lifecycle</td>
+<td title='tests.crud.BookingCrudLifecycleTests.verifyBookingSearchFilterByName()'><b>verifyBookingSearchFilterByName</b><br>Test class: tests.crud.BookingCrudLifecycleTests<br>Test method: Verify query parameter filtering by firstname and lastname</td>
 <td></td>
 <td>0</td>
 <td>tests.crud.BookingCrudLifecycleTests@6580cfdd</td></tr>
@@ -106,22 +91,42 @@ function toggleAllBoxes() {
 <td>0</td>
 <td>tests.contract.ApiSchemaContractTests@7e0b85f9</td></tr>
 <tr>
-<td title='tests.smoke.ApiHealthSmokeTests.verifyValidAuthTokenGeneration()'><b>verifyValidAuthTokenGeneration</b><br>Test class: tests.smoke.ApiHealthSmokeTests<br>Test method: Verify valid admin credentials issue an active session token</td>
+<td title='tests.crud.BookingCrudLifecycleTests.verifyCompleteBookingCrudLifecycle()'><b>verifyCompleteBookingCrudLifecycle</b><br>Test class: tests.crud.BookingCrudLifecycleTests<br>Test method: Verify full Create -> Read -> Update -> Patch -> Delete booking lifecycle</td>
 <td></td>
 <td>0</td>
-<td>tests.smoke.ApiHealthSmokeTests@a9cd3b1</td></tr>
+<td>tests.crud.BookingCrudLifecycleTests@6580cfdd</td></tr>
 <tr>
-<td title='tests.negative.BookingNegativeValidationTests.verifyUnicodeAndEmojiRoundTrip()'><b>verifyUnicodeAndEmojiRoundTrip</b><br>Test class: tests.negative.BookingNegativeValidationTests<br>Test method: Verify multi-byte UTF-8 and emoji characters survive JSON serialization round-trip</td>
+<td title='tests.negative.BookingNegativeValidationTests.verifyNonExistentBookingReturns404()'><b>verifyNonExistentBookingReturns404</b><br>Test class: tests.negative.BookingNegativeValidationTests<br>Test method: Verify requesting a non-existent booking ID returns HTTP 404 Not Found</td>
 <td></td>
 <td>0</td>
 <td>tests.negative.BookingNegativeValidationTests@9353778</td></tr>
+<tr>
+<td title='tests.contract.ApiSchemaContractTests.verifyBookingEndpointsMatchJsonSchema()'><b>verifyBookingEndpointsMatchJsonSchema</b><br>Test class: tests.contract.ApiSchemaContractTests<br>Test method: Enforce JSON Schema contracts on POST /booking and GET /booking/{id}</td>
+<td></td>
+<td>0</td>
+<td>tests.contract.ApiSchemaContractTests@7e0b85f9</td></tr>
+<tr>
+<td title='tests.smoke.ApiHealthSmokeTests.verifyInvalidCredentialsRejected()'><b>verifyInvalidCredentialsRejected</b><br>Test class: tests.smoke.ApiHealthSmokeTests<br>Test method: Verify invalid credentials are rejected without issuing a token</td>
+<td></td>
+<td>0</td>
+<td>tests.smoke.ApiHealthSmokeTests@a9cd3b1</td></tr>
 <tr>
 <td title='tests.security.ApiSecurityBoundaryTests.verifyUnauthenticatedDeleteIsRejected()'><b>verifyUnauthenticatedDeleteIsRejected</b><br>Test class: tests.security.ApiSecurityBoundaryTests<br>Test method: Verify unauthenticated DELETE without session cookie returns HTTP 403 Forbidden</td>
 <td></td>
 <td>0</td>
 <td>tests.security.ApiSecurityBoundaryTests@63355449</td></tr>
 <tr>
-<td title='tests.negative.BookingNegativeValidationTests.verifyNonExistentBookingReturns404()'><b>verifyNonExistentBookingReturns404</b><br>Test class: tests.negative.BookingNegativeValidationTests<br>Test method: Verify requesting a non-existent booking ID returns HTTP 404 Not Found</td>
+<td title='tests.security.ApiSecurityBoundaryTests.verifyForgedTokenMutationIsRejected()'><b>verifyForgedTokenMutationIsRejected</b><br>Test class: tests.security.ApiSecurityBoundaryTests<br>Test method: Verify forged/expired session token on PUT and PATCH returns HTTP 403 Forbidden</td>
+<td></td>
+<td>0</td>
+<td>tests.security.ApiSecurityBoundaryTests@63355449</td></tr>
+<tr>
+<td title='tests.negative.BookingNegativeValidationTests.verifyMalformedJsonPayloadReturns400()'><b>verifyMalformedJsonPayloadReturns400</b><br>Test class: tests.negative.BookingNegativeValidationTests<br>Test method: Verify malformed JSON payload on POST /booking returns HTTP 400 Bad Request</td>
+<td></td>
+<td>0</td>
+<td>tests.negative.BookingNegativeValidationTests@9353778</td></tr>
+<tr>
+<td title='tests.negative.BookingNegativeValidationTests.verifyUnicodeAndEmojiRoundTrip()'><b>verifyUnicodeAndEmojiRoundTrip</b><br>Test class: tests.negative.BookingNegativeValidationTests<br>Test method: Verify multi-byte UTF-8 and emoji characters survive JSON serialization round-trip</td>
 <td></td>
 <td>0</td>
 <td>tests.negative.BookingNegativeValidationTests@9353778</td></tr>
@@ -130,11 +135,6 @@ function toggleAllBoxes() {
 <td></td>
 <td>1</td>
 <td>tests.smoke.ApiHealthSmokeTests@a9cd3b1</td></tr>
-<tr>
-<td title='tests.contract.ApiSchemaContractTests.verifyBookingEndpointsMatchJsonSchema()'><b>verifyBookingEndpointsMatchJsonSchema</b><br>Test class: tests.contract.ApiSchemaContractTests<br>Test method: Enforce JSON Schema contracts on POST /booking and GET /booking/{id}</td>
-<td></td>
-<td>0</td>
-<td>tests.contract.ApiSchemaContractTests@7e0b85f9</td></tr>
 </table><p>
 </body>
 </html>

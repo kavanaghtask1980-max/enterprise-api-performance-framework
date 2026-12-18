@@ -1,4 +1,0 @@
-<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="API Suite"><test name="Tests"><classes>
-    <class name="tests.contract.ApiSchemaContractTests"/>
-  </classes></test></suite>

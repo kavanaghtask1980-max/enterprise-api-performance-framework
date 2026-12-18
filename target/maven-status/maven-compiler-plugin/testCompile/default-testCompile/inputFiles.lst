@@ -1,7 +1,0 @@
-C:\Users\kavan\api_perf_auto\src\test\java\base\BaseApiTest.java
-C:\Users\kavan\api_perf_auto\src\test\java\listener\ApiTestListener.java
-C:\Users\kavan\api_perf_auto\src\test\java\tests\contract\ApiSchemaContractTests.java
-C:\Users\kavan\api_perf_auto\src\test\java\tests\crud\BookingCrudLifecycleTests.java
-C:\Users\kavan\api_perf_auto\src\test\java\tests\negative\BookingNegativeValidationTests.java
-C:\Users\kavan\api_perf_auto\src\test\java\tests\security\ApiSecurityBoundaryTests.java
-C:\Users\kavan\api_perf_auto\src\test\java\tests\smoke\ApiHealthSmokeTests.java

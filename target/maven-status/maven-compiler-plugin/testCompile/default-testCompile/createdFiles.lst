@@ -1,7 +1,0 @@
-tests\crud\BookingCrudLifecycleTests.class
-listener\ApiTestListener.class
-tests\security\ApiSecurityBoundaryTests.class
-tests\contract\ApiSchemaContractTests.class
-base\BaseApiTest.class
-tests\negative\BookingNegativeValidationTests.class
-tests\smoke\ApiHealthSmokeTests.class

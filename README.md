@@ -4,6 +4,10 @@
 
 A production-grade **Java 21 + REST Assured 5.5 + Jackson + TestNG + Apache JMeter 5** test automation and performance engineering framework targeting containerized REST microservices.
 
+
+## Live Hosted CI Reports (Auto-Published via GitHub Pages)
+* **[Live Reports Portal (ExtentReports + JMeter HTML Dashboard)](https://github.io/enterprise-api-performance-framework/)**
+
 ---
 
 ## Architectural Highlights
@@ -13,6 +17,10 @@ A production-grade **Java 21 + REST Assured 5.5 + Jackson + TestNG + Apache JMet
 * **Strict JSON Schema Contract Enforcement (json-schema-validator):** Validates field presence, data types, regex date formats (YYYY-MM-DD), and additionalProperties: false across /auth and /booking endpoints.
 * **100% Self-Contained & Collision-Proof Execution:** Provisions unique dynamic payloads (ThreadLocalRandom) and executes guaranteed finally cleanup (safeCleanupBooking) across Smoke, full CRUD (POST -> GET -> PUT -> PATCH -> DELETE), Auth/Security (403 unauthenticated/forged token checks), and Negative/UTF-8/Emoji suites.
 * **Automated Non-GUI Apache JMeter 5 Performance Gate (.jmx + CI/CD):** Parameterized JMeter load plan (CSV Data Set Config, JSON Extractor token & ID correlation, <1000ms Duration Assertion) executed in Non-GUI CLI mode (jmeter -n -t ... -e -o html-dashboard) inside GitHub Actionsfailing the pipeline automatically on any HTTP error or SLA breach and publishing the interactive JMeter HTML Dashboard.
+
+
+## Live Hosted CI Reports (Auto-Published via GitHub Pages)
+* **[Live Reports Portal (ExtentReports + JMeter HTML Dashboard)](https://github.io/enterprise-api-performance-framework/)**
 
 ---
 

@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-API_Suite" class="navigator-link">
+              <span class="suite-name border-passed">API Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-API_Suite" class="navigator-link ">
+                    <span>masterApiSuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-API_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-API_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-API_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-API_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-API_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-API_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">12 methods,   12 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-API_Suite" class="hide-methods passed suite-API_Suite"> (hide)</a> <!-- hide-methods passed suite-API_Suite -->
+                      <a href="#" panel-name="suite-API_Suite" class="show-methods passed suite-API_Suite"> (show)</a> <!-- show-methods passed suite-API_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-API_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.contract.ApiSchemaContractTests" class="method navigator-link" hash-for-method="verifyAuthResponseMatchesJsonSchema">verifyAuthResponseMatchesJsonSchema</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.contract.ApiSchemaContractTests" class="method navigator-link" hash-for-method="verifyBookingEndpointsMatchJsonSchema">verifyBookingEndpointsMatchJsonSchema</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.crud.BookingCrudLifecycleTests" class="method navigator-link" hash-for-method="verifyBookingSearchFilterByName">verifyBookingSearchFilterByName</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.crud.BookingCrudLifecycleTests" class="method navigator-link" hash-for-method="verifyCompleteBookingCrudLifecycle">verifyCompleteBookingCrudLifecycle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.security.ApiSecurityBoundaryTests" class="method navigator-link" hash-for-method="verifyForgedTokenMutationIsRejected">verifyForgedTokenMutationIsRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.smoke.ApiHealthSmokeTests" class="method navigator-link" hash-for-method="verifyInvalidCredentialsRejected">verifyInvalidCredentialsRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.negative.BookingNegativeValidationTests" class="method navigator-link" hash-for-method="verifyMalformedJsonPayloadReturns400">verifyMalformedJsonPayloadReturns400</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.negative.BookingNegativeValidationTests" class="method navigator-link" hash-for-method="verifyNonExistentBookingReturns404">verifyNonExistentBookingReturns404</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.smoke.ApiHealthSmokeTests" class="method navigator-link" hash-for-method="verifyServicePingHealthCheck">verifyServicePingHealthCheck</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.security.ApiSecurityBoundaryTests" class="method navigator-link" hash-for-method="verifyUnauthenticatedDeleteIsRejected">verifyUnauthenticatedDeleteIsRejected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.negative.BookingNegativeValidationTests" class="method navigator-link" hash-for-method="verifyUnicodeAndEmojiRoundTrip">verifyUnicodeAndEmojiRoundTrip</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Suite" title="tests.smoke.ApiHealthSmokeTests" class="method navigator-link" hash-for-method="verifyValidAuthTokenGeneration">verifyValidAuthTokenGeneration</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-API_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-API_Suite" class="panel API_Suite">
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.crud.BookingCrudLifecycleTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBookingSearchFilterByName">
+                  </a> <!-- verifyBookingSearchFilterByName -->
+                  <span class="method-name">verifyBookingSearchFilterByName</span>
+                  <em>
+(Verify query parameter filtering by firstname and lastname)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyCompleteBookingCrudLifecycle">
+                  </a> <!-- verifyCompleteBookingCrudLifecycle -->
+                  <span class="method-name">verifyCompleteBookingCrudLifecycle</span>
+                  <em>
+(Verify full Create -> Read -> Update -> Patch -> Delete booking lifecycle)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.negative.BookingNegativeValidationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyMalformedJsonPayloadReturns400">
+                  </a> <!-- verifyMalformedJsonPayloadReturns400 -->
+                  <span class="method-name">verifyMalformedJsonPayloadReturns400</span>
+                  <em>
+(Verify malformed JSON payload on POST /booking returns HTTP 400 Bad Request)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyNonExistentBookingReturns404">
+                  </a> <!-- verifyNonExistentBookingReturns404 -->
+                  <span class="method-name">verifyNonExistentBookingReturns404</span>
+                  <em>
+(Verify requesting a non-existent booking ID returns HTTP 404 Not Found)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUnicodeAndEmojiRoundTrip">
+                  </a> <!-- verifyUnicodeAndEmojiRoundTrip -->
+                  <span class="method-name">verifyUnicodeAndEmojiRoundTrip</span>
+                  <em>
+(Verify multi-byte UTF-8 and emoji characters survive JSON serialization round-trip)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.smoke.ApiHealthSmokeTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidCredentialsRejected">
+                  </a> <!-- verifyInvalidCredentialsRejected -->
+                  <span class="method-name">verifyInvalidCredentialsRejected</span>
+                  <em>
+(Verify invalid credentials are rejected without issuing a token)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyServicePingHealthCheck">
+                  </a> <!-- verifyServicePingHealthCheck -->
+                  <span class="method-name">verifyServicePingHealthCheck</span>
+                  <em>
+(Verify microservice /ping healthcheck returns HTTP 201 Created)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyValidAuthTokenGeneration">
+                  </a> <!-- verifyValidAuthTokenGeneration -->
+                  <span class="method-name">verifyValidAuthTokenGeneration</span>
+                  <em>
+(Verify valid admin credentials issue an active session token)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.security.ApiSecurityBoundaryTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyForgedTokenMutationIsRejected">
+                  </a> <!-- verifyForgedTokenMutationIsRejected -->
+                  <span class="method-name">verifyForgedTokenMutationIsRejected</span>
+                  <em>
+(Verify forged/expired session token on PUT and PATCH returns HTTP 403 Forbidden)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUnauthenticatedDeleteIsRejected">
+                  </a> <!-- verifyUnauthenticatedDeleteIsRejected -->
+                  <span class="method-name">verifyUnauthenticatedDeleteIsRejected</span>
+                  <em>
+(Verify unauthenticated DELETE without session cookie returns HTTP 403 Forbidden)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.contract.ApiSchemaContractTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAuthResponseMatchesJsonSchema">
+                  </a> <!-- verifyAuthResponseMatchesJsonSchema -->
+                  <span class="method-name">verifyAuthResponseMatchesJsonSchema</span>
+                  <em>
+(Enforce JSON Schema contract on POST /auth response)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBookingEndpointsMatchJsonSchema">
+                  </a> <!-- verifyBookingEndpointsMatchJsonSchema -->
+                  <span class="method-name">verifyBookingEndpointsMatchJsonSchema</span>
+                  <em>
+(Enforce JSON Schema contracts on POST /booking and GET /booking/{id})                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+        </div> <!-- panel API_Suite -->
+        <div panel-name="test-xml-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/src/test/resources/suites/masterApiSuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;API Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Tests&quot; verbose=&quot;0&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.smoke.ApiHealthSmokeTests&quot;/&gt;
+      &lt;class name=&quot;tests.crud.BookingCrudLifecycleTests&quot;/&gt;
+      &lt;class name=&quot;tests.contract.ApiSchemaContractTests&quot;/&gt;
+      &lt;class name=&quot;tests.security.ApiSecurityBoundaryTests&quot;/&gt;
+      &lt;class name=&quot;tests.negative.BookingNegativeValidationTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Tests --&gt;
+&lt;/suite&gt; &lt;!-- API Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Tests (5 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_API_Suite');
+function tableData_API_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(12);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyServicePingHealthCheck')
+data.setCell(0, 2, 'tests.smoke.ApiHealthSmokeTests')
+data.setCell(0, 3, 1741);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyBookingSearchFilterByName')
+data.setCell(1, 2, 'tests.crud.BookingCrudLifecycleTests')
+data.setCell(1, 3, 472);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyValidAuthTokenGeneration')
+data.setCell(2, 2, 'tests.smoke.ApiHealthSmokeTests')
+data.setCell(2, 3, 348);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyCompleteBookingCrudLifecycle')
+data.setCell(3, 2, 'tests.crud.BookingCrudLifecycleTests')
+data.setCell(3, 3, 161);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyBookingEndpointsMatchJsonSchema')
+data.setCell(4, 2, 'tests.contract.ApiSchemaContractTests')
+data.setCell(4, 3, 152);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyAuthResponseMatchesJsonSchema')
+data.setCell(5, 2, 'tests.contract.ApiSchemaContractTests')
+data.setCell(5, 3, 151);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyForgedTokenMutationIsRejected')
+data.setCell(6, 2, 'tests.security.ApiSecurityBoundaryTests')
+data.setCell(6, 3, 60);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyUnicodeAndEmojiRoundTrip')
+data.setCell(7, 2, 'tests.negative.BookingNegativeValidationTests')
+data.setCell(7, 3, 52);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyUnauthenticatedDeleteIsRejected')
+data.setCell(8, 2, 'tests.security.ApiSecurityBoundaryTests')
+data.setCell(8, 3, 40);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyInvalidCredentialsRejected')
+data.setCell(9, 2, 'tests.smoke.ApiHealthSmokeTests')
+data.setCell(9, 3, 21);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'verifyNonExistentBookingReturns404')
+data.setCell(10, 2, 'tests.negative.BookingNegativeValidationTests')
+data.setCell(10, 3, 15);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyMalformedJsonPayloadReturns400')
+data.setCell(11, 2, 'tests.negative.BookingNegativeValidationTests')
+data.setCell(11, 3, 10);
+window.suiteTableData['API_Suite']= { tableData: data, tableDiv: 'times-div-API_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 3 seconds</span>
+              <div id="times-div-API_Suite">
+              </div> <!-- times-div-API_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for API Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-API_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.smoke.ApiHealthSmokeTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initClients</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyServicePingHealthCheck</span>
+                <span class="method-start">16 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyValidAuthTokenGeneration</span>
+                <span class="method-start">1763 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyInvalidCredentialsRejected</span>
+                <span class="method-start">2112 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.crud.BookingCrudLifecycleTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initClients</span>
+                <span class="method-start">2134 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyCompleteBookingCrudLifecycle</span>
+                <span class="method-start">2135 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyBookingSearchFilterByName</span>
+                <span class="method-start">2297 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.contract.ApiSchemaContractTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initClients</span>
+                <span class="method-start">2770 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyAuthResponseMatchesJsonSchema</span>
+                <span class="method-start">2771 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyBookingEndpointsMatchJsonSchema</span>
+                <span class="method-start">2924 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.security.ApiSecurityBoundaryTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initClients</span>
+                <span class="method-start">3077 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyForgedTokenMutationIsRejected</span>
+                <span class="method-start">3078 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyUnauthenticatedDeleteIsRejected</span>
+                <span class="method-start">3140 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.negative.BookingNegativeValidationTests</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">initClients</span>
+                <span class="method-start">3181 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyMalformedJsonPayloadReturns400</span>
+                <span class="method-start">3182 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyNonExistentBookingReturns404</span>
+                <span class="method-start">3193 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyUnicodeAndEmojiRoundTrip</span>
+                <span class="method-start">3210 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

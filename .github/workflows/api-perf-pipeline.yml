@@ -150,7 +150,7 @@ jobs:
       - name: Tear Down Microservice SUT
         if: always()
         run: docker compose down
-publish-live-reports:
+  publish-live-reports:
     needs: [rest-assured-api-suite, jmeter-performance-gate]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest

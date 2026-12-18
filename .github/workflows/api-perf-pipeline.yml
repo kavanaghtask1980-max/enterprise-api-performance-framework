@@ -110,13 +110,21 @@ jobs:
             -l results/load_results.jtl \
             -e -o results/html-dashboard
 
-      - name: Enforce Zero-Error & SLA Latency Quality Gate
+      - name: Enforce Zero-Error & p95 Latency SLA Quality Gate
         run: |
-          FAILURES=$(awk -F',' 'NR>1 && $8=="false" {count++} END {print count+0}' performance/results/load_results.jtl)
-          TOTAL=$(awk 'NR>1 {count++} END {print count+0}' performance/results/load_results.jtl)
-          echo "Total Samplers Executed: $TOTAL | Failed Samplers (HTTP or >1000ms SLA): $FAILURES"
+          JTL="performance/results/load_results.jtl"
+          TOTAL=$(awk 'NR>1 {c++} END {print c+0}' "$JTL")
+          FAILURES=$(awk -F',' 'NR>1 && $8=="false" {c++} END {print c+0}' "$JTL")
+          P95=$(awk -F',' 'NR>1 {print $2}' "$JTL" | sort -n | awk '{a[NR]=$1} END {idx=int(NR*0.95); if(idx<1) idx=1; print a[idx]+0}')
+          MAX=$(awk -F',' 'NR>1 {print $2}' "$JTL" | sort -n | tail -n 1)
+          echo "=== JMeter SLA Gate Summary ==="
+          echo "Total Requests: $TOTAL | Errors/Timeouts: $FAILURES | p95 Latency: ${P95}ms | Max Latency: ${MAX}ms"
           if [ "$FAILURES" -gt 0 ]; then
-            echo "PERFORMANCE GATE FAILED: $FAILURES requests breached SLA or returned errors."
+            echo "GATE FAILED: $FAILURES requests failed HTTP or 1000ms duration assertion."
+            exit 1
+          fi
+          if [ "$P95" -gt 500 ]; then
+            echo "GATE FAILED: p95 latency (${P95}ms) breached 500ms SLA threshold."
             exit 1
           fi
 

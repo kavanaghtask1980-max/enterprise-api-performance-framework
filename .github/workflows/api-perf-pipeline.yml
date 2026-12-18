@@ -27,6 +27,14 @@ on:
           - '5'
           - '10'
           - '25'
+      perf_profile:
+        description: 'JMeter Performance Test Profile'
+        required: true
+        default: 'load'
+        type: choice
+        options:
+          - load
+          - spike
       loops:
         description: 'JMeter Iterations per Virtual User'
         required: true

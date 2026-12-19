@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="2.573" tests="12" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="3.516" tests="12" errors="0" skipped="0" failures="0">
   <properties>
     <property name="apiPass" value=""/>
     <property name="java.specification.version" value="21"/>
@@ -13,7 +13,7 @@
     <property name="java.vm.specification.version" value="21"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="sun.boot.library.path" value="/usr/lib/jvm/temurin-21-jdk-amd64/lib"/>
-    <property name="sun.java.command" value="/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/surefire/surefirebooter-20261219115011595_3.jar /home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/surefire 2026-12-19T11-50-11_531-jvmRun1 surefire-20261219115011595_1tmp surefire_0-20261219115011595_2tmp"/>
+    <property name="sun.java.command" value="/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/surefire/surefirebooter-20261219115510888_3.jar /home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/surefire 2026-12-19T11-55-10_778-jvmRun1 surefire-20261219115510888_1tmp surefire_0-20261219115510888_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/test-classes:/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/classes:/home/runner/.m2/repository/io/rest-assured/rest-assured/5.5.1/rest-assured-5.5.1.jar:/home/runner/.m2/repository/org/apache/groovy/groovy/4.0.22/groovy-4.0.22.jar:/home/runner/.m2/repository/org/apache/groovy/groovy-xml/4.0.22/groovy-xml-4.0.22.jar:/home/runner/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/home/runner/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/home/runner/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/home/runner/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/home/runner/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/home/runner/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/home/runner/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/home/runner/.m2/repository/io/rest-assured/json-path/5.5.1/json-path-5.5.1.jar:/home/runner/.m2/repository/org/apache/groovy/groovy-json/4.0.22/groovy-json-4.0.22.jar:/home/runner/.m2/repository/io/rest-assured/rest-assured-common/5.5.1/rest-assured-common-5.5.1.jar:/home/runner/.m2/repository/io/rest-assured/xml-path/5.5.1/xml-path-5.5.1.jar:/home/runner/.m2/repository/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.jar:/home/runner/.m2/repository/io/rest-assured/json-schema-validator/5.5.1/json-schema-validator-5.5.1.jar:/home/runner/.m2/repository/com/github/java-json-tools/json-schema-validator/2.2.14/json-schema-validator-2.2.14.jar:/home/runner/.m2/repository/com/github/java-json-tools/jackson-coreutils-equivalence/1.0/jackson-coreutils-equivalence-1.0.jar:/home/runner/.m2/repository/com/github/java-json-tools/jackson-coreutils/2.0/jackson-coreutils-2.0.jar:/home/runner/.m2/repository/com/github/java-json-tools/msg-simple/1.2/msg-simple-1.2.jar:/home/runner/.m2/repository/com/github/java-json-tools/btf/1.3/btf-1.3.jar:/home/runner/.m2/repository/com/github/java-json-tools/json-schema-core/1.2.14/json-schema-core-1.2.14.jar:/home/runner/.m2/repository/com/github/java-json-tools/uri-template/0.10/uri-template-0.10.jar:/home/runner/.m2/repository/org/mozilla/rhino/1.7.7.2/rhino-1.7.7.2.jar:/home/runner/.m2/repository/com/sun/mail/mailapi/1.6.2/mailapi-1.6.2.jar:/home/runner/.m2/repository/joda-time/joda-time/2.10.5/joda-time-2.10.5.jar:/home/runner/.m2/repository/com/googlecode/libphonenumber/libphonenumber/8.11.1/libphonenumber-8.11.1.jar:/home/runner/.m2/repository/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar:/home/runner/.m2/repository/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar:/home/runner/.m2/repository/com/google/guava/guava/33.2.1-jre/guava-33.2.1-jre.jar:/home/runner/.m2/repository/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar:/home/runner/.m2/repository/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/runner/.m2/repository/org/checkerframework/checker-qual/3.42.0/checker-qual-3.42.0.jar:/home/runner/.m2/repository/com/google/errorprone/error_prone_annotations/2.26.1/error_prone_annotations-2.26.1.jar:/home/runner/.m2/repository/com/google/j2objc/j2objc-annotations/3.0.0/j2objc-annotations-3.0.0.jar:/home/runner/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.18.2/jackson-databind-2.18.2.jar:/home/runner/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.18.2/jackson-annotations-2.18.2.jar:/home/runner/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.18.2/jackson-core-2.18.2.jar:/home/runner/.m2/repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.2/jackson-datatype-jsr310-2.18.2.jar:/home/runner/.m2/repository/org/testng/testng/7.10.2/testng-7.10.2.jar:/home/runner/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/home/runner/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/home/runner/.m2/repository/org/webjars/jquery/3.7.1/jquery-3.7.1.jar:/home/runner/.m2/repository/com/aventstack/extentreports/5.1.2/extentreports-5.1.2.jar:/home/runner/.m2/repository/io/reactivex/rxjava3/rxjava/3.1.6/rxjava-3.1.6.jar:/home/runner/.m2/repository/org/reactivestreams/reactive-streams/1.0.4/reactive-streams-1.0.4.jar:/home/runner/.m2/repository/org/freemarker/freemarker/2.3.32/freemarker-2.3.32.jar:/home/runner/.m2/repository/org/projectlombok/lombok/1.18.26/lombok-1.18.26.jar:/home/runner/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/home/runner/.m2/repository/org/slf4j/slf4j-simple/2.0.16/slf4j-simple-2.0.16.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -28,14 +28,14 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/surefire/surefirebooter-20261219115011595_3.jar"/>
+    <property name="surefire.real.class.path" value="/home/runner/work/enterprise-api-performance-framework/enterprise-api-performance-framework/target/surefire/surefirebooter-20261219115510888_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.13.1+2-LTS"/>
     <property name="user.name" value="runner"/>
     <property name="stdout.encoding" value="UTF-8"/>
     <property name="path.separator" value=":"/>
     <property name="apiUser" value=""/>
-    <property name="os.version" value="7.0.0-1021-aws"/>
+    <property name="os.version" value="7.0.0-1024-azure"/>
     <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
@@ -58,7 +58,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="verifyServicePingHealthCheck" classname="tests.smoke.ApiHealthSmokeTests" time="0.845">
+  <testcase name="verifyServicePingHealthCheck" classname="tests.smoke.ApiHealthSmokeTests" time="1.197">
     <system-out><![CDATA[Request URI:	http://localhost:3001/ping
 Request method:	GET
 ]]></system-out>
@@ -67,17 +67,17 @@ SLF4J: Defaulting to no-operation (NOP) logger implementation
 SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
 ]]></system-err>
   </testcase>
-  <testcase name="verifyValidAuthTokenGeneration" classname="tests.smoke.ApiHealthSmokeTests" time="0.257">
+  <testcase name="verifyValidAuthTokenGeneration" classname="tests.smoke.ApiHealthSmokeTests" time="0.279">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 ]]></system-out>
   </testcase>
-  <testcase name="verifyInvalidCredentialsRejected" classname="tests.smoke.ApiHealthSmokeTests" time="0.017">
+  <testcase name="verifyInvalidCredentialsRejected" classname="tests.smoke.ApiHealthSmokeTests" time="0.021">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 ]]></system-out>
   </testcase>
-  <testcase name="verifyCompleteBookingCrudLifecycle" classname="tests.crud.BookingCrudLifecycleTests" time="0.112">
+  <testcase name="verifyCompleteBookingCrudLifecycle" classname="tests.crud.BookingCrudLifecycleTests" time="0.126">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 Request URI:	http://localhost:3001/booking
@@ -94,23 +94,23 @@ Request URI:	http://localhost:3001/booking/11
 Request method:	GET
 ]]></system-out>
   </testcase>
-  <testcase name="verifyBookingSearchFilterByName" classname="tests.crud.BookingCrudLifecycleTests" time="0.335">
+  <testcase name="verifyBookingSearchFilterByName" classname="tests.crud.BookingCrudLifecycleTests" time="0.384">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 Request URI:	http://localhost:3001/booking
 Request method:	POST
-Request URI:	http://localhost:3001/booking?firstname=FilterProbe_83545&lastname=Kavanagh
+Request URI:	http://localhost:3001/booking?firstname=FilterProbe_61429&lastname=Kavanagh
 Request method:	GET
 Request URI:	http://localhost:3001/booking/12
 Request method:	DELETE
 ]]></system-out>
   </testcase>
-  <testcase name="verifyAuthResponseMatchesJsonSchema" classname="tests.contract.ApiSchemaContractTests" time="0.143">
+  <testcase name="verifyAuthResponseMatchesJsonSchema" classname="tests.contract.ApiSchemaContractTests" time="0.128">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 ]]></system-out>
   </testcase>
-  <testcase name="verifyBookingEndpointsMatchJsonSchema" classname="tests.contract.ApiSchemaContractTests" time="0.114">
+  <testcase name="verifyBookingEndpointsMatchJsonSchema" classname="tests.contract.ApiSchemaContractTests" time="0.128">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 Request URI:	http://localhost:3001/booking
@@ -121,7 +121,7 @@ Request URI:	http://localhost:3001/booking/13
 Request method:	DELETE
 ]]></system-out>
   </testcase>
-  <testcase name="verifyForgedTokenMutationIsRejected" classname="tests.security.ApiSecurityBoundaryTests" time="0.042">
+  <testcase name="verifyForgedTokenMutationIsRejected" classname="tests.security.ApiSecurityBoundaryTests" time="0.054">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 Request URI:	http://localhost:3001/booking
@@ -134,7 +134,7 @@ Request URI:	http://localhost:3001/booking/14
 Request method:	DELETE
 ]]></system-out>
   </testcase>
-  <testcase name="verifyUnauthenticatedDeleteIsRejected" classname="tests.security.ApiSecurityBoundaryTests" time="0.028">
+  <testcase name="verifyUnauthenticatedDeleteIsRejected" classname="tests.security.ApiSecurityBoundaryTests" time="0.036">
     <system-out><![CDATA[Request URI:	http://localhost:3001/auth
 Request method:	POST
 Request URI:	http://localhost:3001/booking
@@ -150,7 +150,7 @@ Request method:	DELETE
 Request method:	POST
 ]]></system-out>
   </testcase>
-  <testcase name="verifyNonExistentBookingReturns404" classname="tests.negative.BookingNegativeValidationTests" time="0.006">
+  <testcase name="verifyNonExistentBookingReturns404" classname="tests.negative.BookingNegativeValidationTests" time="0.01">
     <system-out><![CDATA[Request URI:	http://localhost:3001/booking/99999999
 Request method:	GET
 ]]></system-out>

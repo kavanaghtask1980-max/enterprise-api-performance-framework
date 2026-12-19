@@ -202,41 +202,6 @@
           <div class="suite-API_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">tests.smoke.ApiHealthSmokeTests</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyInvalidCredentialsRejected">
-                  </a> <!-- verifyInvalidCredentialsRejected -->
-                  <span class="method-name">verifyInvalidCredentialsRejected</span>
-                  <em>
-(Verify invalid credentials are rejected without issuing a token)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyServicePingHealthCheck">
-                  </a> <!-- verifyServicePingHealthCheck -->
-                  <span class="method-name">verifyServicePingHealthCheck</span>
-                  <em>
-(Verify microservice /ping healthcheck returns HTTP 201 Created)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="verifyValidAuthTokenGeneration">
-                  </a> <!-- verifyValidAuthTokenGeneration -->
-                  <span class="method-name">verifyValidAuthTokenGeneration</span>
-                  <em>
-(Verify valid admin credentials issue an active session token)                  </em>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-API_Suite-class-passed -->
-          <div class="suite-API_Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
               <span class="class-name">tests.negative.BookingNegativeValidationTests</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -265,6 +230,41 @@
                   <span class="method-name">verifyUnicodeAndEmojiRoundTrip</span>
                   <em>
 (Verify multi-byte UTF-8 and emoji characters survive JSON serialization round-trip)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Suite-class-passed -->
+          <div class="suite-API_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.smoke.ApiHealthSmokeTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidCredentialsRejected">
+                  </a> <!-- verifyInvalidCredentialsRejected -->
+                  <span class="method-name">verifyInvalidCredentialsRejected</span>
+                  <em>
+(Verify invalid credentials are rejected without issuing a token)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyServicePingHealthCheck">
+                  </a> <!-- verifyServicePingHealthCheck -->
+                  <span class="method-name">verifyServicePingHealthCheck</span>
+                  <em>
+(Verify microservice /ping healthcheck returns HTTP 201 Created)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyValidAuthTokenGeneration">
+                  </a> <!-- verifyValidAuthTokenGeneration -->
+                  <span class="method-name">verifyValidAuthTokenGeneration</span>
+                  <em>
+(Verify valid admin credentials issue an active session token)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -381,51 +381,51 @@ data.addRows(12);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'verifyServicePingHealthCheck')
 data.setCell(0, 2, 'tests.smoke.ApiHealthSmokeTests')
-data.setCell(0, 3, 1090);
+data.setCell(0, 3, 979);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'verifyBookingSearchFilterByName')
 data.setCell(1, 2, 'tests.crud.BookingCrudLifecycleTests')
-data.setCell(1, 3, 373);
+data.setCell(1, 3, 334);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'verifyValidAuthTokenGeneration')
 data.setCell(2, 2, 'tests.smoke.ApiHealthSmokeTests')
-data.setCell(2, 3, 269);
+data.setCell(2, 3, 256);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'verifyBookingEndpointsMatchJsonSchema')
+data.setCell(3, 1, 'verifyAuthResponseMatchesJsonSchema')
 data.setCell(3, 2, 'tests.contract.ApiSchemaContractTests')
-data.setCell(3, 3, 127);
+data.setCell(3, 3, 142);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'verifyCompleteBookingCrudLifecycle')
-data.setCell(4, 2, 'tests.crud.BookingCrudLifecycleTests')
-data.setCell(4, 3, 114);
+data.setCell(4, 1, 'verifyBookingEndpointsMatchJsonSchema')
+data.setCell(4, 2, 'tests.contract.ApiSchemaContractTests')
+data.setCell(4, 3, 113);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'verifyAuthResponseMatchesJsonSchema')
-data.setCell(5, 2, 'tests.contract.ApiSchemaContractTests')
-data.setCell(5, 3, 105);
+data.setCell(5, 1, 'verifyCompleteBookingCrudLifecycle')
+data.setCell(5, 2, 'tests.crud.BookingCrudLifecycleTests')
+data.setCell(5, 3, 112);
 data.setCell(6, 0, 6)
 data.setCell(6, 1, 'verifyForgedTokenMutationIsRejected')
 data.setCell(6, 2, 'tests.security.ApiSecurityBoundaryTests')
-data.setCell(6, 3, 48);
+data.setCell(6, 3, 41);
 data.setCell(7, 0, 7)
 data.setCell(7, 1, 'verifyUnicodeAndEmojiRoundTrip')
 data.setCell(7, 2, 'tests.negative.BookingNegativeValidationTests')
-data.setCell(7, 3, 34);
+data.setCell(7, 3, 41);
 data.setCell(8, 0, 8)
 data.setCell(8, 1, 'verifyUnauthenticatedDeleteIsRejected')
 data.setCell(8, 2, 'tests.security.ApiSecurityBoundaryTests')
-data.setCell(8, 3, 29);
+data.setCell(8, 3, 27);
 data.setCell(9, 0, 9)
 data.setCell(9, 1, 'verifyInvalidCredentialsRejected')
 data.setCell(9, 2, 'tests.smoke.ApiHealthSmokeTests')
 data.setCell(9, 3, 16);
 data.setCell(10, 0, 10)
-data.setCell(10, 1, 'verifyNonExistentBookingReturns404')
+data.setCell(10, 1, 'verifyMalformedJsonPayloadReturns400')
 data.setCell(10, 2, 'tests.negative.BookingNegativeValidationTests')
-data.setCell(10, 3, 9);
+data.setCell(10, 3, 10);
 data.setCell(11, 0, 11)
-data.setCell(11, 1, 'verifyMalformedJsonPayloadReturns400')
+data.setCell(11, 1, 'verifyNonExistentBookingReturns404')
 data.setCell(11, 2, 'tests.negative.BookingNegativeValidationTests')
-data.setCell(11, 3, 7);
+data.setCell(11, 3, 5);
 window.suiteTableData['API_Suite']= { tableData: data, tableDiv: 'times-div-API_Suite'}
 return data;
 }
@@ -463,79 +463,79 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyServicePingHealthCheck</span>
-                <span class="method-start">12 ms</span>
+                <span class="method-start">13 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyValidAuthTokenGeneration</span>
-                <span class="method-start">1107 ms</span>
+                <span class="method-start">998 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyInvalidCredentialsRejected</span>
-                <span class="method-start">1377 ms</span>
+                <span class="method-start">1256 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.crud.BookingCrudLifecycleTests</div> <!-- chronological-class-name -->
-              <div class="test-method">
-                <span class="method-name">verifyCompleteBookingCrudLifecycle</span>
-                <span class="method-start">1395 ms</span>
-              </div> <!-- test-method -->
               <div class="configuration-class before">
                 <span class="method-name">initClients</span>
-                <span class="method-start">1395 ms</span>
+                <span class="method-start">1274 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
+                <span class="method-name">verifyCompleteBookingCrudLifecycle</span>
+                <span class="method-start">1276 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
                 <span class="method-name">verifyBookingSearchFilterByName</span>
-                <span class="method-start">1510 ms</span>
+                <span class="method-start">1391 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.contract.ApiSchemaContractTests</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">initClients</span>
-                <span class="method-start">1884 ms</span>
+                <span class="method-start">1727 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyAuthResponseMatchesJsonSchema</span>
-                <span class="method-start">1885 ms</span>
+                <span class="method-start">1728 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyBookingEndpointsMatchJsonSchema</span>
-                <span class="method-start">1991 ms</span>
+                <span class="method-start">1872 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.security.ApiSecurityBoundaryTests</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">initClients</span>
-                <span class="method-start">2119 ms</span>
+                <span class="method-start">1986 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyForgedTokenMutationIsRejected</span>
-                <span class="method-start">2120 ms</span>
+                <span class="method-start">1987 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyUnauthenticatedDeleteIsRejected</span>
-                <span class="method-start">2171 ms</span>
+                <span class="method-start">2030 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">tests.negative.BookingNegativeValidationTests</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">verifyMalformedJsonPayloadReturns400</span>
-                <span class="method-start">2201 ms</span>
+                <span class="method-start">2058 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-class before">
                 <span class="method-name">initClients</span>
-                <span class="method-start">2201 ms</span>
+                <span class="method-start">2058 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">verifyNonExistentBookingReturns404</span>
-                <span class="method-start">2209 ms</span>
+                <span class="method-start">2069 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">verifyUnicodeAndEmojiRoundTrip</span>
-                <span class="method-start">2219 ms</span>
+                <span class="method-start">2075 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

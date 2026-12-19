@@ -2,84 +2,84 @@
 <testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-19T11:27:11 UTC" name="API Suite" finished-at="2026-12-19T11:27:13 UTC" duration-ms="2268">
+  <suite started-at="2026-12-19T11:50:12 UTC" name="API Suite" finished-at="2026-12-19T11:50:14 UTC" duration-ms="2128">
     <groups>
     </groups>
-    <test started-at="2026-12-19T11:27:11 UTC" name="Tests" finished-at="2026-12-19T11:27:13 UTC" duration-ms="2268">
+    <test started-at="2026-12-19T11:50:12 UTC" name="Tests" finished-at="2026-12-19T11:50:14 UTC" duration-ms="2128">
       <class name="tests.contract.ApiSchemaContractTests">
-        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.contract.ApiSchemaContractTests@7e0b85f9]" started-at="2026-12-19T11:27:13 UTC" name="initClients" finished-at="2026-12-19T11:27:13 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.contract.ApiSchemaContractTests@7e0b85f9]" started-at="2026-12-19T11:50:13 UTC" name="initClients" finished-at="2026-12-19T11:50:13 UTC" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initClients -->
-        <test-method signature="verifyAuthResponseMatchesJsonSchema()[pri:0, instance:tests.contract.ApiSchemaContractTests@7e0b85f9]" started-at="2026-12-19T11:27:13 UTC" name="verifyAuthResponseMatchesJsonSchema" description="Enforce JSON Schema contract on POST /auth response" finished-at="2026-12-19T11:27:13 UTC" duration-ms="105" status="PASS">
+        <test-method signature="verifyAuthResponseMatchesJsonSchema()[pri:0, instance:tests.contract.ApiSchemaContractTests@7e0b85f9]" started-at="2026-12-19T11:50:13 UTC" name="verifyAuthResponseMatchesJsonSchema" description="Enforce JSON Schema contract on POST /auth response" finished-at="2026-12-19T11:50:13 UTC" duration-ms="142" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyAuthResponseMatchesJsonSchema -->
-        <test-method signature="verifyBookingEndpointsMatchJsonSchema()[pri:0, instance:tests.contract.ApiSchemaContractTests@7e0b85f9]" started-at="2026-12-19T11:27:13 UTC" name="verifyBookingEndpointsMatchJsonSchema" description="Enforce JSON Schema contracts on POST /booking and GET /booking/{id}" finished-at="2026-12-19T11:27:13 UTC" duration-ms="127" status="PASS">
+        <test-method signature="verifyBookingEndpointsMatchJsonSchema()[pri:0, instance:tests.contract.ApiSchemaContractTests@7e0b85f9]" started-at="2026-12-19T11:50:13 UTC" name="verifyBookingEndpointsMatchJsonSchema" description="Enforce JSON Schema contracts on POST /booking and GET /booking/{id}" finished-at="2026-12-19T11:50:14 UTC" duration-ms="113" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyBookingEndpointsMatchJsonSchema -->
       </class> <!-- tests.contract.ApiSchemaContractTests -->
       <class name="tests.crud.BookingCrudLifecycleTests">
-        <test-method signature="verifyCompleteBookingCrudLifecycle()[pri:1, instance:tests.crud.BookingCrudLifecycleTests@6580cfdd]" started-at="2026-12-19T11:27:12 UTC" name="verifyCompleteBookingCrudLifecycle" description="Verify full Create -&gt; Read -&gt; Update -&gt; Patch -&gt; Delete booking lifecycle" finished-at="2026-12-19T11:27:13 UTC" duration-ms="114" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- verifyCompleteBookingCrudLifecycle -->
-        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.crud.BookingCrudLifecycleTests@6580cfdd]" started-at="2026-12-19T11:27:12 UTC" name="initClients" finished-at="2026-12-19T11:27:12 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.crud.BookingCrudLifecycleTests@6580cfdd]" started-at="2026-12-19T11:50:13 UTC" name="initClients" finished-at="2026-12-19T11:50:13 UTC" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initClients -->
-        <test-method signature="verifyBookingSearchFilterByName()[pri:2, instance:tests.crud.BookingCrudLifecycleTests@6580cfdd]" started-at="2026-12-19T11:27:13 UTC" name="verifyBookingSearchFilterByName" description="Verify query parameter filtering by firstname and lastname" finished-at="2026-12-19T11:27:13 UTC" duration-ms="373" status="PASS">
+        <test-method signature="verifyCompleteBookingCrudLifecycle()[pri:1, instance:tests.crud.BookingCrudLifecycleTests@6580cfdd]" started-at="2026-12-19T11:50:13 UTC" name="verifyCompleteBookingCrudLifecycle" description="Verify full Create -&gt; Read -&gt; Update -&gt; Patch -&gt; Delete booking lifecycle" finished-at="2026-12-19T11:50:13 UTC" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCompleteBookingCrudLifecycle -->
+        <test-method signature="verifyBookingSearchFilterByName()[pri:2, instance:tests.crud.BookingCrudLifecycleTests@6580cfdd]" started-at="2026-12-19T11:50:13 UTC" name="verifyBookingSearchFilterByName" description="Verify query parameter filtering by firstname and lastname" finished-at="2026-12-19T11:50:13 UTC" duration-ms="334" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyBookingSearchFilterByName -->
       </class> <!-- tests.crud.BookingCrudLifecycleTests -->
       <class name="tests.negative.BookingNegativeValidationTests">
-        <test-method signature="verifyMalformedJsonPayloadReturns400()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:27:13 UTC" name="verifyMalformedJsonPayloadReturns400" description="Verify malformed JSON payload on POST /booking returns HTTP 400 Bad Request" finished-at="2026-12-19T11:27:13 UTC" duration-ms="7" status="PASS">
+        <test-method signature="verifyMalformedJsonPayloadReturns400()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:50:14 UTC" name="verifyMalformedJsonPayloadReturns400" description="Verify malformed JSON payload on POST /booking returns HTTP 400 Bad Request" finished-at="2026-12-19T11:50:14 UTC" duration-ms="10" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyMalformedJsonPayloadReturns400 -->
-        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:27:13 UTC" name="initClients" finished-at="2026-12-19T11:27:13 UTC" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:50:14 UTC" name="initClients" finished-at="2026-12-19T11:50:14 UTC" duration-ms="0" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initClients -->
-        <test-method signature="verifyNonExistentBookingReturns404()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:27:13 UTC" name="verifyNonExistentBookingReturns404" description="Verify requesting a non-existent booking ID returns HTTP 404 Not Found" finished-at="2026-12-19T11:27:13 UTC" duration-ms="9" status="PASS">
+        <test-method signature="verifyNonExistentBookingReturns404()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:50:14 UTC" name="verifyNonExistentBookingReturns404" description="Verify requesting a non-existent booking ID returns HTTP 404 Not Found" finished-at="2026-12-19T11:50:14 UTC" duration-ms="5" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyNonExistentBookingReturns404 -->
-        <test-method signature="verifyUnicodeAndEmojiRoundTrip()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:27:13 UTC" name="verifyUnicodeAndEmojiRoundTrip" description="Verify multi-byte UTF-8 and emoji characters survive JSON serialization round-trip" finished-at="2026-12-19T11:27:13 UTC" duration-ms="34" status="PASS">
+        <test-method signature="verifyUnicodeAndEmojiRoundTrip()[pri:0, instance:tests.negative.BookingNegativeValidationTests@9353778]" started-at="2026-12-19T11:50:14 UTC" name="verifyUnicodeAndEmojiRoundTrip" description="Verify multi-byte UTF-8 and emoji characters survive JSON serialization round-trip" finished-at="2026-12-19T11:50:14 UTC" duration-ms="41" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUnicodeAndEmojiRoundTrip -->
       </class> <!-- tests.negative.BookingNegativeValidationTests -->
       <class name="tests.smoke.ApiHealthSmokeTests">
-        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:27:11 UTC" name="initClients" finished-at="2026-12-19T11:27:11 UTC" duration-ms="8" status="PASS">
+        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:50:12 UTC" name="initClients" finished-at="2026-12-19T11:50:12 UTC" duration-ms="7" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initClients -->
-        <test-method signature="verifyServicePingHealthCheck()[pri:1, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:27:11 UTC" name="verifyServicePingHealthCheck" description="Verify microservice /ping healthcheck returns HTTP 201 Created" finished-at="2026-12-19T11:27:12 UTC" duration-ms="1090" status="PASS">
+        <test-method signature="verifyServicePingHealthCheck()[pri:1, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:50:12 UTC" name="verifyServicePingHealthCheck" description="Verify microservice /ping healthcheck returns HTTP 201 Created" finished-at="2026-12-19T11:50:13 UTC" duration-ms="979" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyServicePingHealthCheck -->
-        <test-method signature="verifyValidAuthTokenGeneration()[pri:2, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:27:12 UTC" name="verifyValidAuthTokenGeneration" description="Verify valid admin credentials issue an active session token" finished-at="2026-12-19T11:27:12 UTC" duration-ms="269" status="PASS">
+        <test-method signature="verifyValidAuthTokenGeneration()[pri:2, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:50:13 UTC" name="verifyValidAuthTokenGeneration" description="Verify valid admin credentials issue an active session token" finished-at="2026-12-19T11:50:13 UTC" duration-ms="256" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyValidAuthTokenGeneration -->
-        <test-method signature="verifyInvalidCredentialsRejected()[pri:3, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:27:12 UTC" name="verifyInvalidCredentialsRejected" description="Verify invalid credentials are rejected without issuing a token" finished-at="2026-12-19T11:27:12 UTC" duration-ms="16" status="PASS">
+        <test-method signature="verifyInvalidCredentialsRejected()[pri:3, instance:tests.smoke.ApiHealthSmokeTests@a9cd3b1]" started-at="2026-12-19T11:50:13 UTC" name="verifyInvalidCredentialsRejected" description="Verify invalid credentials are rejected without issuing a token" finished-at="2026-12-19T11:50:13 UTC" duration-ms="16" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyInvalidCredentialsRejected -->
       </class> <!-- tests.smoke.ApiHealthSmokeTests -->
       <class name="tests.security.ApiSecurityBoundaryTests">
-        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.security.ApiSecurityBoundaryTests@63355449]" started-at="2026-12-19T11:27:13 UTC" name="initClients" finished-at="2026-12-19T11:27:13 UTC" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="initClients()[pri:0, instance:tests.security.ApiSecurityBoundaryTests@63355449]" started-at="2026-12-19T11:50:14 UTC" name="initClients" finished-at="2026-12-19T11:50:14 UTC" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- initClients -->
-        <test-method signature="verifyForgedTokenMutationIsRejected()[pri:0, instance:tests.security.ApiSecurityBoundaryTests@63355449]" started-at="2026-12-19T11:27:13 UTC" name="verifyForgedTokenMutationIsRejected" description="Verify forged/expired session token on PUT and PATCH returns HTTP 403 Forbidden" finished-at="2026-12-19T11:27:13 UTC" duration-ms="48" status="PASS">
+        <test-method signature="verifyForgedTokenMutationIsRejected()[pri:0, instance:tests.security.ApiSecurityBoundaryTests@63355449]" started-at="2026-12-19T11:50:14 UTC" name="verifyForgedTokenMutationIsRejected" description="Verify forged/expired session token on PUT and PATCH returns HTTP 403 Forbidden" finished-at="2026-12-19T11:50:14 UTC" duration-ms="41" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyForgedTokenMutationIsRejected -->
-        <test-method signature="verifyUnauthenticatedDeleteIsRejected()[pri:0, instance:tests.security.ApiSecurityBoundaryTests@63355449]" started-at="2026-12-19T11:27:13 UTC" name="verifyUnauthenticatedDeleteIsRejected" description="Verify unauthenticated DELETE without session cookie returns HTTP 403 Forbidden" finished-at="2026-12-19T11:27:13 UTC" duration-ms="29" status="PASS">
+        <test-method signature="verifyUnauthenticatedDeleteIsRejected()[pri:0, instance:tests.security.ApiSecurityBoundaryTests@63355449]" started-at="2026-12-19T11:50:14 UTC" name="verifyUnauthenticatedDeleteIsRejected" description="Verify unauthenticated DELETE without session cookie returns HTTP 403 Forbidden" finished-at="2026-12-19T11:50:14 UTC" duration-ms="27" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verifyUnauthenticatedDeleteIsRejected -->

@@ -6,7 +6,7 @@ A production-grade **Java 21 + REST Assured 5.5 + Jackson + TestNG + Apache JMet
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports + JMeter HTML Dashboard)](https://github.io)**
+* **[Live Reports Portal (ExtentReports + JMeter HTML Dashboard)](https://kavanaghtask1980-max.github.io/enterprise-api-performance-framework/)**
 
 ---
 
@@ -20,7 +20,7 @@ A production-grade **Java 21 + REST Assured 5.5 + Jackson + TestNG + Apache JMet
 
 
 ## Live Hosted CI Reports (Auto-Published via GitHub Pages)
-* **[Live Reports Portal (ExtentReports + JMeter HTML Dashboard)](https://github.io)**
+* **[Live Reports Portal (ExtentReports + JMeter HTML Dashboard)](https://kavanaghtask1980-max.github.io/enterprise-api-performance-framework/)**
 
 ---
 
